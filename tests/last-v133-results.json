@@ -1,0 +1,547 @@
+[
+ [
+  "PASS",
+  "index.html @ Android 393x851: starts with an honest status chip (Saved, nothing pending)",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Android 393x851: Income + 2 Expenses added through the Notes form are really in IndexedDB (read back from disk), chip says Saved",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Android 393x851: original Notes amounts kept exactly (320 stays 320, 1500 stays 1500)",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Android 393x851: EDIT is saved to disk (320.4 recorded for the entry)",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Android 393x851: DELETE is saved (entry moved to the Deleted bin on disk, not lost)",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Android 393x851: after closing and reopening the app everything is still there",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Android 393x851: no JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Desktop 1280x800: starts with an honest status chip (Saved, nothing pending)",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Desktop 1280x800: Income + 2 Expenses added through the Notes form are really in IndexedDB (read back from disk), chip says Saved",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Desktop 1280x800: original Notes amounts kept exactly (320 stays 320, 1500 stays 1500)",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Desktop 1280x800: EDIT is saved to disk (320.4 recorded for the entry)",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Desktop 1280x800: DELETE is saved (entry moved to the Deleted bin on disk, not lost)",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Desktop 1280x800: after closing and reopening the app everything is still there",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Desktop 1280x800: no JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Android 393x851: starts with an honest status chip (Saved, nothing pending)",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Android 393x851: Income + 2 Expenses added through the Notes form are really in IndexedDB (read back from disk), chip says Saved",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Android 393x851: original Notes amounts kept exactly (320 stays 320, 1500 stays 1500)",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Android 393x851: EDIT is saved to disk (320.4 recorded for the entry)",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Android 393x851: DELETE is saved (entry moved to the Deleted bin on disk, not lost)",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Android 393x851: after closing and reopening the app everything is still there",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Android 393x851: no JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Desktop 1280x800: starts with an honest status chip (Saved, nothing pending)",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Desktop 1280x800: Income + 2 Expenses added through the Notes form are really in IndexedDB (read back from disk), chip says Saved",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Desktop 1280x800: original Notes amounts kept exactly (320 stays 320, 1500 stays 1500)",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Desktop 1280x800: EDIT is saved to disk (320.4 recorded for the entry)",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Desktop 1280x800: DELETE is saved (entry moved to the Deleted bin on disk, not lost)",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Desktop 1280x800: after closing and reopening the app everything is still there",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Desktop 1280x800: no JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "statement transactions are stored apart from their original rows (stmtTx has no raw text, raw store has it)",
+  ""
+ ],
+ [
+  "PASS",
+  "LocalStorage BLOCKED: the old \"browser blocks small-settings storage\" warning is gone because settings really are stored",
+  ""
+ ],
+ [
+  "PASS",
+  "LocalStorage BLOCKED: reminder, category and budget are remembered after closing and reopening",
+  ""
+ ],
+ [
+  "PASS",
+  "LocalStorage BLOCKED: the reminder lives in IndexedDB as exactly ONE record (no duplicates)",
+  ""
+ ],
+ [
+  "PASS",
+  "LocalStorage BLOCKED: changing it again updates the same record (still one, now 14)",
+  ""
+ ],
+ [
+  "PASS",
+  "LocalStorage BLOCKED: Diagnostics states where small settings are kept",
+  ""
+ ],
+ [
+  "PASS",
+  "LocalStorage working: the old \"browser blocks small-settings storage\" warning is gone because settings really are stored",
+  ""
+ ],
+ [
+  "PASS",
+  "LocalStorage working: reminder, category and budget are remembered after closing and reopening",
+  ""
+ ],
+ [
+  "PASS",
+  "LocalStorage working: the reminder lives in IndexedDB as exactly ONE record (no duplicates)",
+  ""
+ ],
+ [
+  "PASS",
+  "LocalStorage working: changing it again updates the same record (still one, now 14)",
+  ""
+ ],
+ [
+  "PASS",
+  "LocalStorage working: Diagnostics states where small settings are kept",
+  ""
+ ],
+ [
+  "PASS",
+  "settings that existed only in LocalStorage (from 1.3.2) are copied into IndexedDB on first start",
+  ""
+ ],
+ [
+  "PASS",
+  "after LocalStorage is cleared the reminder is still remembered (read from IndexedDB)",
+  ""
+ ],
+ [
+  "PASS",
+  "import reminder is due and is shown on screen (reminder logic works from the stored setting)",
+  ""
+ ],
+ [
+  "PASS",
+  "(a) failed write: chip says NOT saved (never \"Saved\"), red alert with Retry save / Download backup",
+  ""
+ ],
+ [
+  "PASS",
+  "(a) ...the failed transaction is NOT on disk but is still in memory (nothing silently lost)",
+  ""
+ ],
+ [
+  "PASS",
+  "(a) ...ROLLBACK: the aborted transaction wrote nothing at all (older record intact, no half-written order list)",
+  ""
+ ],
+ [
+  "PASS",
+  "(a) Retry save after the fault clears: saved, verified, chip back to Saved, banner gone",
+  ""
+ ],
+ [
+  "PASS",
+  "(a) ...and it survives closing and reopening",
+  ""
+ ],
+ [
+  "PASS",
+  "(b) SIMULATED quota error: \"storage is full\" alert with Free up space, chip NOT saved",
+  ""
+ ],
+ [
+  "PASS",
+  "(b) after space is available Retry saves the pending transaction",
+  ""
+ ],
+ [
+  "PASS",
+  "(c) closed database connection: reopened automatically, the entry is saved and verified (no error shown)",
+  ""
+ ],
+ [
+  "PASS",
+  "(d) automatic retry (every 20 s) saves by itself once the fault is gone",
+  ""
+ ],
+ [
+  "PASS",
+  "real 1.3.2 app available for the upgrade test",
+  ""
+ ],
+ [
+  "PASS",
+  "1.3.2 wrote the old layout (db v2, schema 2, raw rows inside the transaction records)",
+  ""
+ ],
+ [
+  "PASS",
+  "1.3.2 data upgraded in place: db v3, schema 3, raw rows moved to the raw store, transaction records keep every amount",
+  ""
+ ],
+ [
+  "PASS",
+  "...nothing lost: identical accounts / statements / transactions / Notes / sums, categories and budget kept",
+  ""
+ ],
+ [
+  "PASS",
+  "...1.3.5 added only its one-time upgrade marker and kept a safety copy (entries counted, backup flag set)",
+  ""
+ ],
+ [
+  "PASS",
+  "...reconciliation history, remembered rules, ignored items and bank amounts are identical (same values) after the upgrade",
+  ""
+ ],
+ [
+  "PASS",
+  "...and the user is told the upgrade happened and was checked",
+  ""
+ ],
+ [
+  "PASS",
+  "...no JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "...and it still loads identically after another restart",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html in a storage-less context: reproduces the user's situation (IndexedDB and LocalStorage both refuse: {\"ls\":\"SecurityError\",\"idb\":\"SecurityError\"})",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: UI still renders and all 6 nav buttons work",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: says plainly that the browser gives the app no storage (no false \"saves your data in its database\", no false \"Saved\")",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: does not claim unsaved changes when nothing was entered yet",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: after an entry the chip says NOT stored and the banner counts the unsaved change (never Saved)",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: the entry is still in memory and Reports/Home include it (nothing lost while the page stays open)",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: \"Save backup file\" works in this mode and contains the entry (the way to keep data here)",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: \"Check storage again\" tells the truth (still no storage), changes are not marked saved",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: Settings stays reachable and shows Diagnostics \"Storage mode: NONE\" plus how to set up cloud backup",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: a reopened session starts empty (browser kept nothing) ... ",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: ...and \"Restore from backup file\" brings the data back in memory",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html in a storage-less context: reproduces the user's situation (IndexedDB and LocalStorage both refuse: {\"ls\":\"SecurityError\",\"idb\":\"SecurityError\"})",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: UI still renders and all 6 nav buttons work",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: says plainly that the browser gives the app no storage (no false \"saves your data in its database\", no false \"Saved\")",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: does not claim unsaved changes when nothing was entered yet",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: after an entry the chip says NOT stored and the banner counts the unsaved change (never Saved)",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: the entry is still in memory and Reports/Home include it (nothing lost while the page stays open)",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: \"Save backup file\" works in this mode and contains the entry (the way to keep data here)",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: \"Check storage again\" tells the truth (still no storage), changes are not marked saved",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: Settings stays reachable and shows Diagnostics \"Storage mode: NONE\" plus how to set up cloud backup",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: a reopened session starts empty (browser kept nothing) ... ",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: ...and \"Restore from backup file\" brings the data back in memory",
+  ""
+ ],
+ [
+  "PASS",
+  "storage-less session: cloud sign-in + passphrase works and sync completes (against the LOCAL MOCK)",
+  ""
+ ],
+ [
+  "PASS",
+  "...chip then says \"Cloud only\" (honest: held by the cloud backup, not on this phone)",
+  ""
+ ],
+ [
+  "PASS",
+  "...the server holds only ciphertext (no readable amounts or descriptions)",
+  ""
+ ],
+ [
+  "PASS",
+  "new session starts empty",
+  ""
+ ],
+ [
+  "PASS",
+  "RESTORE after re-opening with no browser storage: Salary 85000 and Swiggy 320 are back from the cloud",
+  ""
+ ],
+ [
+  "PASS",
+  "no Web Crypto: Settings explains that cloud backup cannot run on this page (and nothing is sent anywhere)",
+  ""
+ ],
+ [
+  "PASS",
+  "OFFLINE: entries are saved on the device (chip Saved, present on disk)",
+  ""
+ ],
+ [
+  "PASS",
+  "OFFLINE: after reopening the app (still offline, opened from a file) the entries are still there",
+  ""
+ ],
+ [
+  "PASS",
+  "backup file downloaded: valid, checksummed, contains both entries",
+  ""
+ ],
+ [
+  "PASS",
+  "RESTORE on a clean browser (desktop, index.html): preview shown, data restored AND saved to disk",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html via http @ Android 393x851: UI renders with CSS, all 6 nav buttons (Home, Activity, Notes, Statements, Reports, Settings) work, no sideways scroll",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html via http @ Android 393x851: no missing files, failed requests or console/JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html via http @ Desktop 1280x800: UI renders with CSS, all 6 nav buttons (Home, Activity, Notes, Statements, Reports, Settings) work, no sideways scroll",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html via http @ Desktop 1280x800: no missing files, failed requests or console/JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html via file @ Android 393x851: UI renders with CSS, all 6 nav buttons (Home, Activity, Notes, Statements, Reports, Settings) work, no sideways scroll",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html via file @ Android 393x851: no missing files, failed requests or console/JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html via file @ Desktop 1280x800: UI renders with CSS, all 6 nav buttons (Home, Activity, Notes, Statements, Reports, Settings) work, no sideways scroll",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html via file @ Desktop 1280x800: no missing files, failed requests or console/JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html via http @ Android 393x851: UI renders with CSS, all 6 nav buttons (Home, Activity, Notes, Statements, Reports, Settings) work, no sideways scroll",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html via http @ Android 393x851: no missing files, failed requests or console/JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html via http @ Desktop 1280x800: UI renders with CSS, all 6 nav buttons (Home, Activity, Notes, Statements, Reports, Settings) work, no sideways scroll",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html via http @ Desktop 1280x800: no missing files, failed requests or console/JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html via file @ Android 393x851: UI renders with CSS, all 6 nav buttons (Home, Activity, Notes, Statements, Reports, Settings) work, no sideways scroll",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html via file @ Android 393x851: no missing files, failed requests or console/JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html via file @ Desktop 1280x800: UI renders with CSS, all 6 nav buttons (Home, Activity, Notes, Statements, Reports, Settings) work, no sideways scroll",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html via file @ Desktop 1280x800: no missing files, failed requests or console/JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "screenshots written",
+  ""
+ ]
+]

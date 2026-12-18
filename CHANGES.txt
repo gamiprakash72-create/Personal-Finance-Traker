@@ -1,0 +1,34 @@
+1.3.3: saves are read back before 'Saved' is shown (status chip); small settings stored in IndexedDB; honest no-storage mode (file:// / content:// / sandboxed pages) with backup-file and cloud paths; automatic database reconnect; raw statement rows moved to their own store; 1.3.2 data upgraded in place. See REPORT-1.3.3.md.
+
+
+1.3.2: split IndexedDB storage, storage monitor and Safe cleanup, Settings/nav fix, encrypted Supabase sync + new-phone restore, Reports from Approved Notes ledger. See REPORT-1.3.2.md and DEPLOY.md.
+Version 1.0.3 changes (existing features untouched)
+- NEW  Excel (.xlsx) import (js/xlsx-import.js): first sheet -> existing CSV parser (same header detection, duplicate detection).
+- NEW  Budget alerts: in-app banner at 80% / 100% of the monthly budget on every tab (current calendar month).
+- NEW  Optional phone notifications (permission asked only when you tap Enable): budget 80%/100% once per month, import reminder once per day.
+- NEW  Import reminder setting (Off / 3 / 7 / 14 / 30 days). Fires only while the app is open or in the background; there is no push server.
+- NEW  netlify.toml: security headers; CSP is Report-Only until verified in a browser. sw.js / manifest.json always revalidated.
+- sw.js: VERSION 1.0.3, caches the new file, notification-click handler. Installed apps show the "Update" button.
+NOT included (need a backend + your credentials): login, cloud DB, sync, encryption, server-side backup.
+Tests: tests/browser-test.js (Playwright + Chromium, run against this build).
+
+Version 1.2.0 changes (existing features untouched; see REPORT.md for what was and was not tested)
+- NEW  Monthly Notes tab: entries (manual, paste, CSV/TXT/Excel import), duplicate-safe import, Deleted-entries bin, month approval/lock.
+- NEW  Notes vs bank-statement reconciliation: amount tolerance (default +/-0.50, configurable), date window (default +/-2 days), description similarity,
+       matched / needs confirmation / in Notes only / in bank only / duplicates, manual confirm and manual link, downloadable report (Excel, CSV, PDF).
+- NEW  Self-transfer protection: never auto-classified; confirmed choices are remembered as rules. Seeded rule: Bhadu/Rent 1,500 => Rent expense.
+- NEW  Notes ledger (approved entries only): monthly + yearly reports, category donut, daily chart, daily list with search/filters, analytics,
+       opening/closing balance (cash + bank), savings goal, exports (Excel, CSV, PDF).
+- NEW  Month-end reminder banner (+ phone notification if you already enabled notifications), Home card.
+- NEW  Backup/restore (v3) and cloud sync now include Notes; strict validation of Notes data on restore/sync.
+- NEW  Standalone single-file HTML (npm run standalone), local-only.
+- UI   Refreshed look (gradient hero, softer cards), 6-tab navigation, desktop sidebar layout, dark mode refinements.
+- FIX  cloud-core buildRecords tolerates fields a device has not created yet.
+- BUILD  scripts/build.js no longer publishes REPORT.md / README.md / docs / standalone output.
+
+Version 1.3.0 (partial master-ledger upgrade; see UPGRADE-REPORT-1.3.0.md for exactly what is and is not done)
+- CHANGE Home dashboard, monthly income/expenses/savings, balance hero, Income-vs-Expense chart, Reports > Summary category breakdown and the monthly budget alert now use APPROVED Notes only (one ledger). Draft/unapproved Notes and bank rows never enter these totals.
+- CHANGE Home balance = opening balance + approved income - approved expenses (Cash + Bank). The bank-statement balance is shown beside it for comparison only.
+- CHANGE Home "Recent transactions" lists approved Notes entries.
+- NEW  tests/master-ledger-browser-test.js (Home/Reports totals, draft exclusion, balance, reload persistence, dark mode, console errors) + screenshots/.
+- Unchanged: bank statement import, reconciliation, matching rules (320/320.40, self-transfer confirmation, Bhadu/Rent 1,500), backup/restore, cloud sync, PWA.

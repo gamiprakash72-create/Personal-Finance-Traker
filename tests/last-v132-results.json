@@ -1,0 +1,517 @@
+[
+ [
+  "PASS",
+  "index.html @ Android 393x851: all 6 bottom-nav buttons work, 5 rounds (30 taps), no JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: tapping the SVG icon itself navigates",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html: tapping the Settings SVG icon opens Settings",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Android small 360x640: all 6 bottom-nav buttons work, 5 rounds (30 taps), no JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html @ Desktop 1280x800: all 6 bottom-nav buttons work, 5 rounds (30 taps), no JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Android 393x851: all 6 bottom-nav buttons work, 5 rounds (30 taps), no JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: tapping the SVG icon itself navigates",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html: tapping the Settings SVG icon opens Settings",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Android small 360x640: all 6 bottom-nav buttons work, 5 rounds (30 taps), no JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html @ Desktop 1280x800: all 6 bottom-nav buttons work, 5 rounds (30 taps), no JS errors",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings + all nav work and Backup/Restore/Storage are reachable | localStorage.getItem throws (blocked storage, the 1.3.0 root cause) | Android",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings + all nav work and Backup/Restore/Storage are reachable | localStorage.getItem throws (blocked storage, the 1.3.0 root cause) | Desktop",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings + all nav work and Backup/Restore/Storage are reachable | localStorage full (setItem QuotaExceeded) | Android",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings + all nav work and Backup/Restore/Storage are reachable | localStorage full (setItem QuotaExceeded) | Desktop",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings + all nav work and Backup/Restore/Storage are reachable | IndexedDB writes fail with QuotaExceeded | Android",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings + all nav work and Backup/Restore/Storage are reachable | IndexedDB writes fail with QuotaExceeded | Desktop",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings + all nav work and Backup/Restore/Storage are reachable | IndexedDB unavailable | Android",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings + all nav work and Backup/Restore/Storage are reachable | IndexedDB unavailable | Desktop",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings + all nav work and Backup/Restore/Storage are reachable | navigator.storage.estimate rejects | Android",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings + all nav work and Backup/Restore/Storage are reachable | navigator.storage.estimate rejects | Desktop",
+  ""
+ ],
+ [
+  "PASS",
+  "A screen that throws shows a safe error card, not a blank page, and the menu stays",
+  ""
+ ],
+ [
+  "PASS",
+  "...and Settings still opens from that broken state",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings opens even if a dialog overlay is open (overlay no longer covers the menu)",
+  ""
+ ],
+ [
+  "PASS",
+  "data persists after reload (4 Notes entries + 1 transaction)",
+  ""
+ ],
+ [
+  "PASS",
+  "IndexedDB v3 has SEPARATE stores (Notes entries, transactions, accounts, settings...)",
+  ""
+ ],
+ [
+  "PASS",
+  "migration kept the old LocalStorage copy until Safe cleanup (no silent deletion)",
+  ""
+ ],
+ [
+  "PASS",
+  "saving with no change writes 0 records; adding one Note writes only a few records (not the whole database)",
+  ""
+ ],
+ [
+  "PASS",
+  "storage warning at 80% usage: shown",
+  ""
+ ],
+ [
+  "PASS",
+  "storage warning at 96% usage: shown",
+  ""
+ ],
+ [
+  "PASS",
+  "storage warning at 40% usage: NOT shown",
+  ""
+ ],
+ [
+  "PASS",
+  "SIMULATED quota exceeded (transaction abort): save reports failure, is not silent, flagged as a storage-full error",
+  ""
+ ],
+ [
+  "PASS",
+  "...the new Note and 1500 rows are NOT lost: still in memory on screen",
+  ""
+ ],
+ [
+  "PASS",
+  "...a red alert says changes are NOT saved and offers Retry / Backup / Free space",
+  ""
+ ],
+ [
+  "PASS",
+  "Settings opens while storage is FULL and shows Storage + Backup + not-saved state",
+  ""
+ ],
+ [
+  "PASS",
+  "all 6 nav buttons work while storage is full",
+  ""
+ ],
+ [
+  "PASS",
+  "Backup download works while storage is full and CONTAINS the unsaved Note + all rows",
+  ""
+ ],
+ [
+  "PASS",
+  "closing the tab while unsaved asks for confirmation",
+  ""
+ ],
+ [
+  "PASS",
+  "proof the warning is honest: the failed Note is NOT in the stored database",
+  ""
+ ],
+ [
+  "PASS",
+  "Safe cleanup scan offers \"Original statement row text\" and states approved records are never touched",
+  ""
+ ],
+ [
+  "PASS",
+  "cleanup is locked until the backup check passes (backup downloaded above => unlocked)",
+  ""
+ ],
+ [
+  "PASS",
+  "Cleanup (compact raw rows) freed space; the pending save then SUCCEEDED; no transaction or Note lost",
+  ""
+ ],
+ [
+  "PASS",
+  "after reload the previously \"full\" data (incl. the new Note) is really stored",
+  ""
+ ],
+ [
+  "PASS",
+  "injected quota error: alert visible",
+  ""
+ ],
+ [
+  "PASS",
+  "Retry save after space is available: saved, alert gone",
+  ""
+ ],
+ [
+  "PASS",
+  "...and the retried Note survives reload",
+  ""
+ ],
+ [
+  "PASS",
+  "entry saved while offline survives reopening",
+  ""
+ ],
+ [
+  "PASS",
+  "created a genuine 1.3.0-format database with the real old app (single \"state\" blob, version 1)",
+  ""
+ ],
+ [
+  "PASS",
+  "1.3.0 database migrated to 1.3.3 with ALL data intact (2 tx, 4 Notes, account, categories, budget)",
+  ""
+ ],
+ [
+  "PASS",
+  "...and the old single-blob copy was kept (not deleted) until the user runs Safe cleanup",
+  ""
+ ],
+ [
+  "PASS",
+  "...and the user is told what happened",
+  ""
+ ],
+ [
+  "PASS",
+  "Safe cleanup identifies the old single-blob database copy as redundant (verified identical to the new stores)",
+  ""
+ ],
+ [
+  "PASS",
+  "cleanup is LOCKED until a backup of the current data exists",
+  ""
+ ],
+ [
+  "PASS",
+  "backup file downloaded and valid (app=pft, checksum present)",
+  ""
+ ],
+ [
+  "PASS",
+  "after the backup, cleanup unlocks",
+  ""
+ ],
+ [
+  "PASS",
+  "cleanup removed the duplicate copies and changed NO financial record (identical signature)",
+  ""
+ ],
+ [
+  "PASS",
+  "after cleanup + reload everything is still there",
+  ""
+ ],
+ [
+  "PASS",
+  "LocalStorage-only install (very old data) migrates, and its duplicate \"stx\" copy is listed for cleanup",
+  ""
+ ],
+ [
+  "PASS",
+  "...PDF statements are reported as never stored",
+  ""
+ ],
+ [
+  "PASS",
+  "without config the app says \"Local only\" and still works",
+  ""
+ ],
+ [
+  "PASS",
+  "config form REFUSES a sb_secret key",
+  ""
+ ],
+ [
+  "PASS",
+  "config form REFUSES a service_role JWT",
+  ""
+ ],
+ [
+  "PASS",
+  "config form REFUSES a non-supabase URL",
+  ""
+ ],
+ [
+  "PASS",
+  "public URL + publishable key accepted; sign-in form appears",
+  ""
+ ],
+ [
+  "PASS",
+  "wrong password is rejected with a clear message",
+  ""
+ ],
+ [
+  "PASS",
+  "FIRST SYNC (device A): status becomes Synced",
+  ""
+ ],
+ [
+  "PASS",
+  "status chip in the header shows \"Synced\"",
+  ""
+ ],
+ [
+  "PASS",
+  "cloud has per-entry Notes records (4), account, statements/meta, keyinfo",
+  ""
+ ],
+ [
+  "PASS",
+  "cloud data is ENCRYPTED: no plaintext Swiggy / Salary / amounts in any payload",
+  ""
+ ],
+ [
+  "PASS",
+  "repeated syncs create NO duplicate cloud rows",
+  ""
+ ],
+ [
+  "PASS",
+  "new entry shows Pending (local first)",
+  ""
+ ],
+ [
+  "PASS",
+  "...then syncs automatically (no button press)",
+  ""
+ ],
+ [
+  "PASS",
+  "server error => status FAILED, message shown, nothing lost locally",
+  ""
+ ],
+ [
+  "PASS",
+  "failed state shows a count of unsent changes and a Retry button",
+  ""
+ ],
+ [
+  "PASS",
+  "tapping the Failed chip retries and succeeds once the server is back",
+  ""
+ ],
+ [
+  "PASS",
+  "offline: entry saved locally; status Offline/Pending (not lost)",
+  ""
+ ],
+ [
+  "PASS",
+  "internet returns => failed/pending changes sync AUTOMATICALLY (no tap)",
+  ""
+ ],
+ [
+  "PASS",
+  "NEW PHONE (nothing connected yet): Home tells the owner how to restore from cloud or a backup file",
+  ""
+ ],
+ [
+  "PASS",
+  "wrong encryption passphrase is rejected on the new phone with a clear message",
+  ""
+ ],
+ [
+  "PASS",
+  "NEW PHONE: login + passphrase => automatic restore finished (Synced)",
+  ""
+ ],
+ [
+  "PASS",
+  "RESTORE: accounts, all 7 approved Notes, categories, budget and opening balances identical to device A",
+  ""
+ ],
+ [
+  "PASS",
+  "RESTORE: Home dashboard totals/balances on the new phone equal device A",
+  ""
+ ],
+ [
+  "PASS",
+  "a fresh phone pushed NOTHING over the cloud (no empty defaults uploaded, no deletions, no changed record)",
+  ""
+ ],
+ [
+  "PASS",
+  "configured fresh install shows the Welcome / restore screen with Sign in + Continue without cloud",
+  ""
+ ],
+ [
+  "PASS",
+  "Welcome path: sign in + passphrase restores everything and opens the app",
+  ""
+ ],
+ [
+  "PASS",
+  "two devices each added a different entry: BOTH are kept on BOTH devices, no duplicates",
+  ""
+ ],
+ [
+  "PASS",
+  "categories edited on both phones are MERGED (nothing lost)",
+  ""
+ ],
+ [
+  "PASS",
+  "restoring an OLD backup file replaced local data with the older set (expected: 5 entries)",
+  ""
+ ],
+ [
+  "PASS",
+  "NEVER OVERWRITE NEWER CLOUD DATA: after syncing an old restore, the cloud still has all 9 entries and 0 tombstones",
+  ""
+ ],
+ [
+  "PASS",
+  "...and the older device RECEIVED the newer entries back (union, nothing deleted)",
+  ""
+ ],
+ [
+  "PASS",
+  "MASS-DELETE GUARD: wiping most records locally pauses sync instead of deleting the cloud copy",
+  ""
+ ],
+ [
+  "PASS",
+  "\"Keep the cloud copy\" brings every record back and syncs",
+  ""
+ ],
+ [
+  "PASS",
+  "a signed-in NON-owner account is blocked (permission denied) before any data or passphrase step, and receives none of the owner data",
+  ""
+ ],
+ [
+  "PASS",
+  "works against a database that has NOT run migration 002 (falls back without client_mod)",
+  ""
+ ],
+ [
+  "PASS",
+  "no uncaught JS errors on device A during all cloud tests",
+  ""
+ ],
+ [
+  "PASS",
+  "Reports > Monthly comes from approved Notes: expenses 3,020, income 85,000, saved 81,980",
+  ""
+ ],
+ [
+  "PASS",
+  "Reports > Monthly category breakdown shows Notes categories (Rent 1,500, Food & Dining 320)",
+  ""
+ ],
+ [
+  "PASS",
+  "a DRAFT (unapproved) Note is excluded from Reports totals",
+  ""
+ ],
+ [
+  "PASS",
+  "People tab is clearly labelled as a bank-statement lookup, not a total",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html opened from disk (file://) on Android: UI renders (not blank), CSS+JS loaded, all 6 nav buttons work, data survives reload",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html opened from disk (file://) on Desktop: UI renders (not blank), CSS+JS loaded, all 6 nav buttons work, data survives reload",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html opened from disk (file://) on Android: UI renders (not blank), CSS+JS loaded, all 6 nav buttons work, data survives reload",
+  ""
+ ],
+ [
+  "PASS",
+  "standalone.html opened from disk (file://) on Desktop: UI renders (not blank), CSS+JS loaded, all 6 nav buttons work, data survives reload",
+  ""
+ ],
+ [
+  "PASS",
+  "index.html copied alone (no css/js folders) shows a clear \"files missing, use standalone.html\" message instead of a blank screen",
+  ""
+ ]
+]

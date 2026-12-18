@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Personal Finance Tracker</title>
+<meta name="theme-color" content="#1A5FE0">
+<meta name="description" content="Track income and expenses, keep monthly Notes as your final record, and verify them against bank statements. Everything stays on this device unless you turn on cloud sync.">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Finance Tracker">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css"></head><body><div class="wrap" id="app"><div id="pft-boot" style="font:16px/1.5 system-ui,sans-serif;padding:32px 20px;text-align:center;color:#14213D">Loading Personal Finance Tracker…</div></div>
+<script src="config.js"></script>
+<script src="js/store-core.js"></script>
+<script src="js/store.js"></script>
+<script src="js/cloud-core.js"></script>
+<script src="js/cloud.js"></script>
+<script src="libs/pdfjs-bundle.js"></script>
+<script src="js/xlsx-import.js"></script>
+<script src="js/notes-core.js"></script>
+<script src="js/daily-core.js"></script>
+<script src="js/notes-ui.js"></script>
+<script src="js/daily-ui.js"></script>
+<script src="js/app.js"></script>
+<script src="js/pwa.js"></script>
+<script>/* blank-screen guard: if the app files did not load (for example only index.html was copied without its css/ js/ libs/ folders) say so instead of showing nothing */
+setTimeout(function(){if(window.PFTBooted)return;var m=document.getElementById('pft-boot');if(!m)return;
+m.innerHTML='<b>The app files could not be loaded.</b><br>This page needs the <code>css</code>, <code>js</code> and <code>libs</code> folders next to it.<br>Android file managers often open files as <code>content://</code>, which blocks the other folders even when they are there. Use <b>standalone.html</b> (one file, no folders needed), or the hosted HTTPS site.<br><small>Missing: '+[['PFTStore','js/store.js'],['PFTStoreCore','js/store-core.js'],['PFTNotesCore','js/notes-core.js'],['PFTNotesUI','js/notes-ui.js'],['PFTDaily','js/daily-core.js'],['PFTDailyUI','js/daily-ui.js'],['pdfjsLib','libs/pdfjs-bundle.js']].filter(function(x){return !window[x[0]]}).map(function(x){return x[1]}).join(', ')+'</small>'},3500);</script></body></html>

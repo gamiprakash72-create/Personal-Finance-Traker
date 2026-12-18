@@ -1,0 +1,210 @@
+{
+ "at": "2026-12-15T05:12:02.898Z",
+ "results": [
+  [
+   "PASS",
+   "app loads without JS errors",
+   ""
+  ],
+  [
+   "PASS",
+   "cloud is inactive when no Supabase config is present (local-only mode)",
+   ""
+  ],
+  [
+   "PASS",
+   "xlsx import creates a statement with 3 transactions",
+   ""
+  ],
+  [
+   "PASS",
+   "xlsx dates (serial + text) parsed",
+   ""
+  ],
+  [
+   "PASS",
+   "invalid .xlsx rejected, existing data untouched",
+   ""
+  ],
+  [
+   "PASS",
+   "current month uses local time (IST 1 Dec 01:00 => 2026-12)",
+   ""
+  ],
+  [
+   "PASS",
+   "budget state: spent 570.50 of 1000, no alert banner",
+   ""
+  ],
+  [
+   "PASS",
+   "80% banner at 570.50/700",
+   ""
+  ],
+  [
+   "PASS",
+   "100% banner at 570.50/500",
+   ""
+  ],
+  [
+   "PASS",
+   "settings shows alerts card with in-app / local / server-push distinction",
+   ""
+  ],
+  [
+   "PASS",
+   "service worker registered",
+   ""
+  ],
+  [
+   "PASS",
+   "environment note: headless Chromium notification permission is \"denied\" (display on a real device not verifiable here)",
+   ""
+  ],
+  [
+   "PASS",
+   "system notification fired for budget exceeded (app calls showNotification with the right title)",
+   ""
+  ],
+  [
+   "PASS",
+   "same alert is not repeated",
+   ""
+  ],
+  [
+   "PASS",
+   "notification preference (100% off) suppresses the notification",
+   ""
+  ],
+  [
+   "PASS",
+   "import reminder banner after 10 days",
+   ""
+  ],
+  [
+   "PASS",
+   "income = 85000 + 5000 (self-transfer credit excluded)",
+   ""
+  ],
+  [
+   "PASS",
+   "expenses = 640 + 5000 (self-transfer, duplicate, deleted excluded)",
+   ""
+  ],
+  [
+   "PASS",
+   "self-transfer pair identified (t2 + u1)",
+   ""
+  ],
+  [
+   "PASS",
+   "duplicate and deleted transactions removed from live set",
+   ""
+  ],
+  [
+   "PASS",
+   "person-wise, category-wise and monthly expense totals agree (5640)",
+   ""
+  ],
+  [
+   "PASS",
+   "yearly expense equals monthly total when all spend is in one month",
+   ""
+  ],
+  [
+   "PASS",
+   "closing balance = sum of each account's latest balance (59360 + 30000)",
+   ""
+  ],
+  [
+   "PASS",
+   "budget remaining = 7000 - 5640 = 1360",
+   ""
+  ],
+  [
+   "PASS",
+   "custom category / vendor names are escaped in every report",
+   ""
+  ],
+  [
+   "PASS",
+   "valid backup round-trips with matching counts",
+   ""
+  ],
+  [
+   "PASS",
+   "backup with unsafe transaction id is rejected",
+   ""
+  ],
+  [
+   "PASS",
+   "backup with a changed value fails its checksum (accidental-corruption check only)",
+   ""
+  ],
+  [
+   "PASS",
+   "prototype-pollution keys are ignored; non-JSON and foreign files rejected",
+   ""
+  ],
+  [
+   "PASS",
+   "restore applies verified data (transaction count preserved)",
+   ""
+  ],
+  [
+   "PASS",
+   "app loads offline",
+   ""
+  ],
+  [
+   "PASS",
+   "data persists after reload (offline)",
+   ""
+  ],
+  [
+   "PASS",
+   "backup download works",
+   ""
+  ],
+  [
+   "PASS",
+   "no JS errors during the run",
+   ""
+  ],
+  [
+   "PASS",
+   "layout checked at 360x640 (all 5 tabs)",
+   ""
+  ],
+  [
+   "PASS",
+   "layout checked at 390x800 (all 5 tabs)",
+   ""
+  ],
+  [
+   "PASS",
+   "layout checked at 768x1024 (all 5 tabs)",
+   ""
+  ],
+  [
+   "PASS",
+   "layout checked at 1280x800 (all 5 tabs)",
+   ""
+  ],
+  [
+   "PASS",
+   "[stubbed network] with cloud configured, the app shows ONLY the sign-in form (no nav, no finance data)",
+   ""
+  ],
+  [
+   "PASS",
+   "[stubbed network] rejected login shows an error and stays locked",
+   ""
+  ],
+  [
+   "PASS",
+   "[stubbed network] no password is written to storage",
+   ""
+  ]
+ ]
+}

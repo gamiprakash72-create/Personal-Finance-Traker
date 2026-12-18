@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Personal Finance Tracker",
+  "short_name": "Finance Tracker",
+  "description": "Track income, expenses, self-transfers and bank statements. Everything stays on this device and works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#1A5FE0",
+  "background_color": "#F3F5F9",
+  "lang": "en",
+  "categories": ["finance", "productivity"],
+  "shortcuts": [
+    { "name": "Add daily entry", "short_name": "Daily entry", "url": "./?tab=daily", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Review month", "short_name": "Review", "url": "./?tab=review", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

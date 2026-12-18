@@ -1,0 +1,5 @@
+# Static site. scripts/build.js writes dist/ (config.js from env vars, version stamp, security headers in dist/_headers).
+# No secrets belong in this file. Set SUPABASE_URL and SUPABASE_ANON_KEY (public anon key only) in Netlify site settings.
+[build]
+  command = "node scripts/build.js"
+  publish = "dist"
